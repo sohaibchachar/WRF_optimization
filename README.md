@@ -69,20 +69,12 @@ Our rigorous evaluation demonstrates:
 The implementation details and source code for this research can be accessed at:
 **https://github.com/moqm25/CapstoneII/**
 
-## 📚 Key Contributions
-
-1. **Methodological Framework**: Advances the framework for solar prediction using machine learning
-2. **Comparative Analysis**: Provides comparative analysis of optimization techniques in enhancing model performance
-3. **Real-time Application**: Demonstrates feasibility of computational steering for real-time parameter tuning
-4. **Renewable Energy**: Contributes to ongoing efforts in enhancing precision of renewable energy forecasts
-
 ## 🎓 Academic Context
 
 This project is part of **CAPSTONE II** at the New Jersey Institute of Technology, focusing on the intersection of:
 - Weather modeling and forecasting
 - Machine learning and optimization
-- Renewable energy management
-- Environmental modeling
+
 
 ## 📈 Impact
 
@@ -91,13 +83,7 @@ This study contributes to:
 - **Renewable Energy Integration**: Enhanced forecasting supports grid integration of solar power
 - **Environmental Modeling**: Demonstrates the potential of computational steering and reinforcement learning in environmental applications
 
-## 🔄 Future Work
 
-Potential areas for future research:
-- Extension to other weather parameters
-- Integration with additional ML techniques
-- Real-world deployment and validation
-- Scalability improvements for larger datasets
 
 
 ## 🙏 Acknowledgments
@@ -107,4 +93,5 @@ We acknowledge the Department of Data Science at NJIT for supporting this resear
 ---
 
 **Note**: This README is based on the research paper. For detailed methodology, experimental setup, and complete results, please refer to the full research paper and source code in the repository.
+
 
